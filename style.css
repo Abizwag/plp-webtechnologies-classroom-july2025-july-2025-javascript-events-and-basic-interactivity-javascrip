@@ -1,0 +1,18 @@
+body.dark-mode {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+.answer {
+  display: none;
+}
+
+.question {
+  cursor: pointer;
+  color: blue;
+}
+
+.error {
+  color: red;
+  font-size: 0.9em;
+}
